@@ -4,7 +4,7 @@ public class Main {
         int firstFriday = 5;
 
         for (int day = firstFriday; day <= 31; day += 7) {
-            System.out.println("сегодня пятница," + day + " число");
+            System.out.println("сегодня пятница," + day + " число. Необходимо подготовить отчет");
         }
 
 
@@ -33,7 +33,9 @@ public class Main {
             System.out.println("Списано 100 рублей");
         }
         System.out.println("Денег" + minusMoney + "хватит на" + dayInParking + "дней");
-        //c for'ом не разобрался, нужна помощь...
+            }
+        }
+
         //task 4
         int month = 0;
         int total = 0;
