@@ -33,8 +33,19 @@ public class Main {
             System.out.println("Списано 100 рублей");
         }
         System.out.println("Денег" + minusMoney + "хватит на" + dayInParking + "дней");
+        int dayInParking2 = 0;
+        int money2 = 500;
+        int minusMoney2 = 0;
+        for (; minusMoney2<money2; dayInParking2++) {
+            if (dayInParking2%5==0) {
+                System.out.println("free day");
+                continue;
             }
+            minusMoney2+=100;
+            System.out.println("Списано 100 рублей");
         }
+        System.out.println("Денег" + minusMoney + "хватит на" + dayInParking + "дней");
+
 
         //task 4
         int month = 0;
@@ -68,10 +79,11 @@ public class Main {
                     System.out.println("Критический перегрев! Прерывание зарядки...");
                     break;
                 }
-            }System.out.println("Месяц " + minute + ": Текущая сумма " + charge + "%");
+            }
+            System.out.println("Месяц " + minute + ": Текущая сумма " + charge + "%");
         }
         System.out.println("Время, затраченное на процесс: " + minute + " минут.");
-            System.out.println("Итоговый заряд батареи: " + charge + "%");
+        System.out.println("Итоговый заряд батареи: " + charge + "%");
 
     }
 }
